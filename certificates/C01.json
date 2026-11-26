@@ -1,0 +1,62 @@
+{
+  "block_dims": {
+    "b1": 1,
+    "b3": 3,
+    "b6": 6,
+    "diff_anti6": 6,
+    "diff_std_anti3": 3,
+    "diff_std_sym3": 3,
+    "diff_sym6": 6,
+    "eq_std3": 3,
+    "eq_triv4": 4
+  },
+  "dimension_checks": [
+    {
+      "blk_diff": 18,
+      "blk_eq": 10,
+      "d": 4,
+      "d4": 256
+    },
+    {
+      "blk_diff": 24,
+      "blk_eq": 13,
+      "d": 5,
+      "d4": 625
+    },
+    {
+      "blk_diff": 30,
+      "blk_eq": 16,
+      "d": 6,
+      "d4": 1296
+    },
+    {
+      "blk_diff": 36,
+      "blk_eq": 19,
+      "d": 7,
+      "d4": 2401
+    },
+    {
+      "blk_diff": 42,
+      "blk_eq": 22,
+      "d": 8,
+      "d4": 4096
+    },
+    {
+      "blk_diff": 90,
+      "blk_eq": 46,
+      "d": 16,
+      "d4": 65536
+    },
+    {
+      "blk_diff": 594,
+      "blk_eq": 298,
+      "d": 100,
+      "d4": 100000000
+    }
+  ],
+  "hermitian_dim": 17,
+  "id": "C01",
+  "num_isotypic_blocks_d_ge_4": 9,
+  "status": "PASS",
+  "title": "Exact Z[d] walled-Brauer isotypic block interpolation & d^4 accounting"
+}

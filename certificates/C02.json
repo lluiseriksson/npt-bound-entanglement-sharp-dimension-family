@@ -1,0 +1,22 @@
+{
+  "AB": [
+    23,
+    3
+  ],
+  "AB_dec": "7.666666",
+  "a": [
+    5,
+    3
+  ],
+  "blocks_verified": 27,
+  "c": [
+    18,
+    37
+  ],
+  "d": 8,
+  "id": "C02",
+  "min_ldlt_pivot_dec": "0.147836",
+  "npt_margin_dec": "0.333333",
+  "status": "PASS",
+  "title": "Independent exact-Q LDL^T certification of Faisal d=8 (23/3)"
+}

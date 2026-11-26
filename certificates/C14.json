@@ -1,0 +1,92 @@
+{
+  "d": 7,
+  "dual_psd_blocks_verified": 162,
+  "id": "C14",
+  "intervals": [
+    {
+      "aL": [
+        33,
+        20
+      ],
+      "aU": [
+        17,
+        10
+      ],
+      "dual_lb_dec": "7.024779"
+    },
+    {
+      "aL": [
+        17,
+        10
+      ],
+      "aU": [
+        7,
+        4
+      ],
+      "dual_lb_dec": "7.042419"
+    },
+    {
+      "aL": [
+        7,
+        4
+      ],
+      "aU": [
+        9,
+        5
+      ],
+      "dual_lb_dec": "7.068125"
+    },
+    {
+      "aL": [
+        9,
+        5
+      ],
+      "aU": [
+        19,
+        10
+      ],
+      "dual_lb_dec": "7.077297"
+    },
+    {
+      "aL": [
+        19,
+        10
+      ],
+      "aU": [
+        11,
+        5
+      ],
+      "dual_lb_dec": "7.151665"
+    },
+    {
+      "aL": [
+        11,
+        5
+      ],
+      "aU": [
+        7,
+        1
+      ],
+      "dual_lb_dec": "7.551816"
+    }
+  ],
+  "intervals_covered": 6,
+  "min_dual_lb": [
+    70247791079,
+    10000000000
+  ],
+  "min_dual_lb_dec": "7.024779",
+  "range": [
+    [
+      33,
+      20
+    ],
+    [
+      7,
+      1
+    ]
+  ],
+  "status": "PASS",
+  "strictly_gt_d": true,
+  "title": "Unconditional exact-Q dual SDP impossibility at d=7 (right half [33/20, 7])"
+}

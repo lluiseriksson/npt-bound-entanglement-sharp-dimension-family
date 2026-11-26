@@ -1,0 +1,55 @@
+{
+  "blocks_checked": [
+    "diff_sym6",
+    "diff_anti6"
+  ],
+  "d_min": 8,
+  "details": [
+    {
+      "block": "diff_sym6",
+      "dim": 6,
+      "max_deg": 16,
+      "minors": 6,
+      "mode": "J+Q"
+    },
+    {
+      "block": "diff_sym6",
+      "dim": 5,
+      "max_deg": 13,
+      "minors": 5,
+      "mode": "J-Q"
+    },
+    {
+      "block": "diff_sym6",
+      "dim": 6,
+      "max_deg": 15,
+      "minors": 6,
+      "mode": "QG"
+    },
+    {
+      "block": "diff_anti6",
+      "dim": 6,
+      "max_deg": 16,
+      "minors": 6,
+      "mode": "J+Q"
+    },
+    {
+      "block": "diff_anti6",
+      "dim": 5,
+      "max_deg": 13,
+      "minors": 5,
+      "mode": "J-Q"
+    },
+    {
+      "block": "diff_anti6",
+      "dim": 6,
+      "max_deg": 15,
+      "minors": 6,
+      "mode": "QG"
+    }
+  ],
+  "id": "C07",
+  "status": "PASS",
+  "title": "All-d>=8 symbolic Sylvester minors: diff_sym6, diff_anti6",
+  "total_sylvester_minors_positive": 34
+}

@@ -1,0 +1,67 @@
+{
+  "id": "C15",
+  "status": "PASS",
+  "title": "Sublinear O(sqrt(d)) exact-Q NPT witnesses at d=16, 25, 36",
+  "witnesses": [
+    {
+      "AB": [
+        1021,
+        100
+      ],
+      "AB_dec": "10.210000",
+      "a": [
+        8,
+        5
+      ],
+      "blocks_verified": 27,
+      "c": [
+        7,
+        20
+      ],
+      "d": 16,
+      "min_ldlt_pivot_dec": "0.001548",
+      "npt_margin_dec": "5.790000",
+      "status": "PASS"
+    },
+    {
+      "AB": [
+        313,
+        25
+      ],
+      "AB_dec": "12.520000",
+      "a": [
+        8,
+        5
+      ],
+      "blocks_verified": 27,
+      "c": [
+        7,
+        25
+      ],
+      "d": 25,
+      "min_ldlt_pivot_dec": "0.001966",
+      "npt_margin_dec": "12.480000",
+      "status": "PASS"
+    },
+    {
+      "AB": [
+        1898,
+        125
+      ],
+      "AB_dec": "15.184000",
+      "a": [
+        8,
+        5
+      ],
+      "blocks_verified": 27,
+      "c": [
+        6,
+        25
+      ],
+      "d": 36,
+      "min_ldlt_pivot_dec": "0.005819",
+      "npt_margin_dec": "20.816000",
+      "status": "PASS"
+    }
+  ]
+}

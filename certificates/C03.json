@@ -1,0 +1,22 @@
+{
+  "AB": [
+    4717,
+    625
+  ],
+  "AB_dec": "7.547200",
+  "a": [
+    8,
+    5
+  ],
+  "blocks_verified": 27,
+  "c": [
+    63,
+    125
+  ],
+  "d": 8,
+  "id": "C03",
+  "min_ldlt_pivot_dec": "0.000112",
+  "npt_margin_dec": "0.452800",
+  "status": "PASS",
+  "title": "Sharp d=8 witness #1 (a=8/5, c=63/125 -> A/B=7.5472, +35.8% NPT margin)"
+}

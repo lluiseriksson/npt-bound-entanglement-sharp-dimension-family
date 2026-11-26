@@ -1,0 +1,48 @@
+{
+  "d": 5,
+  "dual_psd_blocks_verified": 54,
+  "id": "C11",
+  "intervals": [
+    {
+      "aL": [
+        1,
+        1
+      ],
+      "aU": [
+        2,
+        1
+      ],
+      "dual_lb_dec": "5.287810"
+    },
+    {
+      "aL": [
+        2,
+        1
+      ],
+      "aU": [
+        5,
+        1
+      ],
+      "dual_lb_dec": "5.771981"
+    }
+  ],
+  "intervals_covered": 2,
+  "min_dual_lb": [
+    190361189,
+    36000000
+  ],
+  "min_dual_lb_dec": "5.287810",
+  "range": [
+    [
+      1,
+      1
+    ],
+    [
+      5,
+      1
+    ]
+  ],
+  "status": "PASS",
+  "strictly_gt_d": true,
+  "title": "Unconditional exact-Q dual SDP impossibility at d=5"
+}

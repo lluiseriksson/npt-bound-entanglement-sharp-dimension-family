@@ -1,0 +1,6 @@
+name = "NptBoundEntanglementSharp"
+version = "1.0.0"
+defaultTargets = ["NptBoundEntanglementSharp"]
+
+[[lean_lib]]
+name = "NptBoundEntanglementSharp"

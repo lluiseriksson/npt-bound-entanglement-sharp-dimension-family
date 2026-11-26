@@ -1,0 +1,52 @@
+{
+  "ast_audit": {
+    "file": "verify_paper102.py",
+    "status": "PASS",
+    "violations": 0
+  },
+  "id": "C16",
+  "status": "PASS",
+  "title": "Sublinear O(sqrt(d)) exact-Q NPT witnesses at d=64, 100 & zero-float AST self-audit",
+  "witnesses": [
+    {
+      "AB": [
+        10433,
+        500
+      ],
+      "AB_dec": "20.866000",
+      "a": [
+        8,
+        5
+      ],
+      "blocks_verified": 27,
+      "c": [
+        19,
+        100
+      ],
+      "d": 64,
+      "min_ldlt_pivot_dec": "0.010306",
+      "npt_margin_dec": "43.134000",
+      "status": "PASS"
+    },
+    {
+      "AB": [
+        493,
+        20
+      ],
+      "AB_dec": "24.650000",
+      "a": [
+        31,
+        20
+      ],
+      "blocks_verified": 27,
+      "c": [
+        3,
+        20
+      ],
+      "d": 100,
+      "min_ldlt_pivot_dec": "0.003552",
+      "npt_margin_dec": "75.350000",
+      "status": "PASS"
+    }
+  ]
+}

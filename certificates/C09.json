@@ -1,0 +1,37 @@
+{
+  "d": 3,
+  "dual_psd_blocks_verified": 18,
+  "id": "C09",
+  "intervals": [
+    {
+      "aL": [
+        1,
+        1
+      ],
+      "aU": [
+        3,
+        1
+      ],
+      "dual_lb_dec": "3.613060"
+    }
+  ],
+  "intervals_covered": 1,
+  "min_dual_lb": [
+    90326507,
+    25000000
+  ],
+  "min_dual_lb_dec": "3.613060",
+  "range": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "status": "PASS",
+  "strictly_gt_d": true,
+  "title": "Unconditional exact-Q dual SDP impossibility at d=3"
+}

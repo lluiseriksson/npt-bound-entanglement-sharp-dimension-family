@@ -1,0 +1,55 @@
+{
+  "blocks_checked": [
+    "eq_triv4",
+    "eq_std3"
+  ],
+  "d_min": 8,
+  "details": [
+    {
+      "block": "eq_triv4",
+      "dim": 4,
+      "max_deg": 12,
+      "minors": 4,
+      "mode": "J+Q"
+    },
+    {
+      "block": "eq_triv4",
+      "dim": 3,
+      "max_deg": 9,
+      "minors": 3,
+      "mode": "J-Q"
+    },
+    {
+      "block": "eq_triv4",
+      "dim": 4,
+      "max_deg": 11,
+      "minors": 4,
+      "mode": "QG"
+    },
+    {
+      "block": "eq_std3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J+Q"
+    },
+    {
+      "block": "eq_std3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J-Q"
+    },
+    {
+      "block": "eq_std3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "QG"
+    }
+  ],
+  "id": "C06",
+  "status": "PASS",
+  "title": "All-d>=8 symbolic Sylvester minors: eq_triv4, eq_std3",
+  "total_sylvester_minors_positive": 20
+}

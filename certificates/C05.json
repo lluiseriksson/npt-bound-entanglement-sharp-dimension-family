@@ -1,0 +1,77 @@
+{
+  "blocks_checked": [
+    "b1",
+    "b3",
+    "b6"
+  ],
+  "d_min": 8,
+  "details": [
+    {
+      "block": "b1",
+      "dim": 1,
+      "max_deg": 2,
+      "minors": 1,
+      "mode": "J+Q"
+    },
+    {
+      "block": "b1",
+      "dim": 1,
+      "max_deg": 2,
+      "minors": 1,
+      "mode": "J-Q"
+    },
+    {
+      "block": "b1",
+      "dim": 1,
+      "max_deg": 2,
+      "minors": 1,
+      "mode": "QG"
+    },
+    {
+      "block": "b3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J+Q"
+    },
+    {
+      "block": "b3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J-Q"
+    },
+    {
+      "block": "b3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "QG"
+    },
+    {
+      "block": "b6",
+      "dim": 6,
+      "max_deg": 12,
+      "minors": 6,
+      "mode": "J+Q"
+    },
+    {
+      "block": "b6",
+      "dim": 6,
+      "max_deg": 12,
+      "minors": 6,
+      "mode": "J-Q"
+    },
+    {
+      "block": "b6",
+      "dim": 6,
+      "max_deg": 12,
+      "minors": 6,
+      "mode": "QG"
+    }
+  ],
+  "id": "C05",
+  "status": "PASS",
+  "title": "All-d>=8 symbolic Sylvester minors: b1, b3, b6",
+  "total_sylvester_minors_positive": 30
+}

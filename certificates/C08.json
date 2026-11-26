@@ -1,0 +1,55 @@
+{
+  "blocks_checked": [
+    "diff_std_sym3",
+    "diff_std_anti3"
+  ],
+  "d_min": 8,
+  "details": [
+    {
+      "block": "diff_std_sym3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J+Q"
+    },
+    {
+      "block": "diff_std_sym3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J-Q"
+    },
+    {
+      "block": "diff_std_sym3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "QG"
+    },
+    {
+      "block": "diff_std_anti3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J+Q"
+    },
+    {
+      "block": "diff_std_anti3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "J-Q"
+    },
+    {
+      "block": "diff_std_anti3",
+      "dim": 3,
+      "max_deg": 6,
+      "minors": 3,
+      "mode": "QG"
+    }
+  ],
+  "id": "C08",
+  "status": "PASS",
+  "title": "All-d>=8 symbolic Sylvester minors: diff_std_sym3, diff_std_anti3",
+  "total_sylvester_minors_positive": 18
+}

@@ -1,0 +1,102 @@
+{
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "file": "C01.json",
+      "id": "C01",
+      "sha256": "48544301275d27384239127abb8ecb3ffd28852e60df048340f01d2837fc63f7",
+      "title": "Exact Z[d] walled-Brauer isotypic block interpolation & d^4 accounting"
+    },
+    {
+      "file": "C02.json",
+      "id": "C02",
+      "sha256": "77c540f906431406bbf1a2c272603701743f7fcc503dfed7c026ebda9e088189",
+      "title": "Independent exact-Q LDL^T certification of Faisal d=8 (23/3)"
+    },
+    {
+      "file": "C03.json",
+      "id": "C03",
+      "sha256": "9400a7c11f82b9589d2f6a1a0cd0cacacb45b3e3a3176367262bd3b4e0d4dcc8",
+      "title": "Sharp d=8 witness #1 (a=8/5, c=63/125 -> A/B=7.5472, +35.8% NPT margin)"
+    },
+    {
+      "file": "C04.json",
+      "id": "C04",
+      "sha256": "7453ff74c6e93499f48feb86055629200c765424db3db6dc1de29a6a5b7f4b27",
+      "title": "Sharp d=8 witness #2 (a=8/5, c=101/200 -> A/B=7.559, +32.3% NPT margin)"
+    },
+    {
+      "file": "C05.json",
+      "id": "C05",
+      "sha256": "d0d8e8b69a3b93d4775ab6146d9ba29b2148345cc699d70db3a53f8aee321d36",
+      "title": "All-d>=8 symbolic Sylvester minors: b1, b3, b6"
+    },
+    {
+      "file": "C06.json",
+      "id": "C06",
+      "sha256": "afa5ca54fab4261c1bf99f16daf8dba00b23000c0a3e370e925f15017bf9ac4d",
+      "title": "All-d>=8 symbolic Sylvester minors: eq_triv4, eq_std3"
+    },
+    {
+      "file": "C07.json",
+      "id": "C07",
+      "sha256": "827677e95c2a08f447e5a28fd2faaea37e4cf35e5217c2e3dd6fce44d46e4449",
+      "title": "All-d>=8 symbolic Sylvester minors: diff_sym6, diff_anti6"
+    },
+    {
+      "file": "C08.json",
+      "id": "C08",
+      "sha256": "c1d1c8d3f1eea4e3c9d09b45468ed70bb046412f91f3db7144c9080238c030b6",
+      "title": "All-d>=8 symbolic Sylvester minors: diff_std_sym3, diff_std_anti3"
+    },
+    {
+      "file": "C09.json",
+      "id": "C09",
+      "sha256": "25ad5a1592a1b2c795304ab9020ec57fae58032479466daf44c9b14fdefdf925",
+      "title": "Unconditional exact-Q dual SDP impossibility at d=3"
+    },
+    {
+      "file": "C10.json",
+      "id": "C10",
+      "sha256": "aae3d2e1a4bfab19259fe1a71ae18230259e8e0edea988720fb5f509c2a994c8",
+      "title": "Unconditional exact-Q dual SDP impossibility at d=4"
+    },
+    {
+      "file": "C11.json",
+      "id": "C11",
+      "sha256": "a29078e560eb0366a0c01f55435ea0d600f8a5c7a2b895bb267b2451e339d40b",
+      "title": "Unconditional exact-Q dual SDP impossibility at d=5"
+    },
+    {
+      "file": "C12.json",
+      "id": "C12",
+      "sha256": "08df2dd821b2bb42c826d7a4d6855bdde516d19a8a0320c06216292414ba5ec3",
+      "title": "Unconditional exact-Q dual SDP impossibility at d=6"
+    },
+    {
+      "file": "C13.json",
+      "id": "C13",
+      "sha256": "d512f24aa2d02bfc3c8832ad1ba15589d656d3e35f0a1e3832b4a44cd5c1fca3",
+      "title": "Unconditional exact-Q dual SDP impossibility at d=7 (left half [1, 33/20])"
+    },
+    {
+      "file": "C14.json",
+      "id": "C14",
+      "sha256": "927123b440260345b1f9d3653626b4801f540105800a2ebb4abb618533b5c9d1",
+      "title": "Unconditional exact-Q dual SDP impossibility at d=7 (right half [33/20, 7])"
+    },
+    {
+      "file": "C15.json",
+      "id": "C15",
+      "sha256": "c136b8024d5609cbd2911d6d5d21fb7541ac3e2bc2b096b39b32136176e87954",
+      "title": "Sublinear O(sqrt(d)) exact-Q NPT witnesses at d=16, 25, 36"
+    },
+    {
+      "file": "C16.json",
+      "id": "C16",
+      "sha256": "007c0da905c6389b41ccf698d277f68aeb9c227d05c09dbdb6baa55976ca0987",
+      "title": "Sublinear O(sqrt(d)) exact-Q NPT witnesses at d=64, 100 & zero-float AST self-audit"
+    }
+  ],
+  "protocol": "NPT-WALLED-BRAUER-1.0"
+}
